@@ -3,7 +3,7 @@
 |-----|----|--------|
 |1|SWAGAT|B|
 |2|VINYA|B|
-|3|IMAGE|
+|3|IMAGES|
 
 
 ## SWAGAT NAYAK
