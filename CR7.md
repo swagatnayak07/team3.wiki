@@ -1,3 +1,9 @@
-# HEADING
+# 0.1HEADING
+|SL.NO|NAME|DIVISION|
+|-----|----|--------|
+|1|SWAGAT|B|
+|2|VINYA|B|
+
+
 ## SWAGAT NAYAK
-### HEADING2
+###0.2 HEADING2
